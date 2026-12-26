@@ -5,6 +5,8 @@
 **Is a Little Slip Worth It? Certified Fast Lifting for Learned Grasp Policies Under a Static-to-Kinetic Friction Drop**
 Clement Aidoo, CANLABS (Paper 7). MuJoCo simulation, pre-registered. Preprint: [doi:10.31224/8685](https://doi.org/10.31224/8685). Archive: [doi:10.5281/zenodo.23769371](https://doi.org/10.5281/zenodo.23769371). Paper: [`paper/Aidoo_lift_shield.pdf`](paper/Aidoo_lift_shield.pdf)
 
+> **Preprint version 2 (26 Dec 2026):** updated AI-use disclosure wording only; methods, data and results are unchanged from version 1.
+
 - `lift_env.py`: rig, probe, model controller, slip bound (Proposition 1) and grip/time shields
 - `validate.py`: rig validation (V1–V4) → `results/validation.json`
 - `PROTOCOL.md`: frozen protocol (committed before training) with dated deviations
